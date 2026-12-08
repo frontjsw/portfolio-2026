@@ -1,0 +1,128 @@
+.contact-page {
+  .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+  }
+
+  /* ----- header ----- */
+  .contact-header {
+    display: flex;
+    flex-direction: column;
+    padding: 48px 0 96px;
+    .contact-eyebrow {
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: #888;
+    }
+    .contact-heading {
+      margin-top: 16px;
+      font-size: 80px;
+      line-height: 1.2;
+      font-weight: 500;
+      color: #fff;
+    }
+    .contact-description {
+      margin-top: 20px;
+      font-size: 20px;
+      line-height: 1.5;
+      color: #ccc;
+      word-break: keep-all;
+    }
+  }
+
+  /* ----- list ----- */
+  .contact-list {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    .contact-item {
+      display: grid;
+      grid-template-columns: 1fr 2fr auto;
+      align-items: center;
+      gap: 0 48px;
+      padding: 40px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .contact-label {
+      font-size: 18px;
+      line-height: 1.4;
+      color: #ccc;
+    }
+    .contact-value {
+      justify-self: start;
+      font-size: 40px;
+      font-weight: 500;
+      line-height: 1.3;
+      color: #fff;
+      word-break: break-all;
+      background: linear-gradient(#fff, #fff) no-repeat left bottom / 0 1px;
+      transition: background-size 0.3s ease;
+      &:hover {
+        background-size: 100% 1px;
+      }
+    }
+    .contact-action {
+      display: flex;
+      align-items: center;
+      gap: 0 6px;
+      height: 40px;
+      padding: 0 16px;
+      font-size: 14px;
+      color: #ddd;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+      &:hover,
+      &.is-copied {
+        color: #000;
+        background-color: #fff;
+        border-color: #fff;
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .contact-page {
+    .contact-header .contact-heading {
+      font-size: 56px;
+    }
+    .contact-list {
+      .contact-item {
+        grid-template-columns: 1fr auto;
+        gap: 8px 24px;
+        padding: 32px 0;
+      }
+      .contact-label {
+        grid-column: 1 / -1;
+        font-size: 16px;
+      }
+      .contact-value {
+        font-size: 32px;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-page {
+    .content-wrapper {
+      padding: 24px;
+    }
+    .contact-header {
+      padding: 24px 0 56px;
+      .contact-heading {
+        font-size: 40px;
+      }
+      .contact-description {
+        font-size: 16px;
+      }
+    }
+    .contact-list .contact-value {
+      font-size: 20px;
+    }
+  }
+}

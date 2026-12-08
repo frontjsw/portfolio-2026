@@ -1,217 +1,222 @@
-/* ========================================================================= */
-/* Home Style */
-/* ========================================================================= */
-.home {
-  .section {
+.home-page {
+  .content-wrapper {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 120px;
-    scroll-margin-top: 92px;
-    .section-title {
-      width: 100%;
-      margin-bottom: 48px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid #eee;
-      font-size: 16px;
-      font-weight: 600;
-      color: #999;
+    gap: 48px 0;
+    .section {
+      padding: 48px;
+      .main-title-wrap {
+        display: flex;
+        flex-direction: column;
+        gap: 20px 0;
+        text-align: center;
+        .main-title {
+          font-size: 80px;
+          line-height: 1.2;
+          font-weight: 500;
+          color: #fff;
+        }
+        .main-description {
+          font-size: 20px;
+          line-height: 1.4;
+          color: #ccc;
+        }
+      }
     }
-    &:not(.info-section) {
-      border-top: 1px solid #eee;
-    }
-    &:nth-child(even) {
-      background-color: #fafafa;
-    }
-  }
-
-  .info-section {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    padding: 100px 120px;
-    /* ----- info-section 좌측 ----- */
-    .info-main {
+    .project-section {
       display: flex;
       flex-direction: column;
       gap: 20px 0;
-      .info-label {
-        display: block;
-        font-size: 16px;
-        font-weight: 600;
-        color: #999;
-      }
-      .info-description {
-        font-size: 26px;
-        font-weight: 500;
-        color: #111;
-      }
-      .info-contact {
-        position: relative;
+      .title-wrap {
         display: flex;
         align-items: center;
-        gap: 0 4px;
-        width: fit-content;
-        font-size: 16px;
-        font-weight: 600;
-        color: #111;
-        transition: gap 0.4s ease;
-        &::after {
-          content: "";
-          position: absolute;
-          left: 0;
-          bottom: -2px;
-          width: 0;
-          height: 1px;
-          background-color: #111;
-          transition: 0.4s;
-        }
-        &:hover {
-          gap: 0 8px;
-          &::after {
-            width: 100%;
-          }
-        }
-      }
-    }
-    /* ----- info-section 우측 ----- */
-    .info-side {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 40px 0;
-    }
-    .info-stats {
-      display: flex;
-      .info-stat {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-end;
-        gap: 6px 0;
-        padding: 0 32px;
-        border-left: 1px solid #eee;
-        &:first-child {
-          border-left: none;
-        }
-        &:last-child {
-          padding-right: 0;
-        }
-        .num {
-          font-size: 36px;
-          font-weight: 600;
-          color: #111;
-        }
-        .text {
-          font-size: 14px;
-          color: #999;
-        }
-      }
-    }
-    .info-career {
-      text-align: right;
-      .info-career-title {
-        margin-bottom: 8px;
-        font-size: 12px;
-        font-weight: 600;
+        justify-content: space-between;
+        width: 100%;
+        font-size: 18px;
+        line-height: 1.4;
         color: #ccc;
-      }
-      .info-career-list {
-        display: flex;
-        flex-direction: column;
-        gap: 12px 0;
-        .info-career-item {
+
+        .all-project-btn {
           display: flex;
-          flex-direction: column;
-          gap: 4px 0;
-          .info-career-company {
-            font-size: 20px;
-            font-weight: 700;
-            color: #111;
-          }
-          .info-career-period {
-            font-size: 14px;
-            color: #999;
-          }
+          align-items: center;
+          gap: 0 4px;
+          color: #ccc;
         }
       }
-    }
-    .info-stack-list {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 8px;
-      max-width: 320px;
-      .info-stack-item {
-        padding: 6px 12px;
-        border: 1px solid #ddd;
-        border-radius: 999px;
-        font-size: 14px;
-        font-weight: 500;
-        color: #555;
+      .project-wrap {
+        .project-list {
+          display: grid;
+          gap: 16px;
+          grid-template-columns: repeat(3, 1fr);
+        }
       }
     }
   }
 }
 
-/* ========================================================================= */
-/* Home Media Quary */
-/* ========================================================================= */
-
-.home {
-  /* ----- section ----- */
-  .section {
-    @media (max-width: 1024px) {
-      padding: 80px 48px;
-    }
-
-    @media (max-width: 640px) {
-      padding: 56px 24px;
-      scroll-margin-top: 64px;
-      .section-title {
-        margin-bottom: 32px;
-      }
+/* ----- 일하는 방식 ----- */
+.home-page .content-wrapper .intro-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px 0;
+  .title-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #ccc;
+    .all-project-btn {
+      display: flex;
+      align-items: center;
+      gap: 0 4px;
+      color: #ccc;
     }
   }
-
-  /* ----- info-section ----- */
-  .info-section {
-    @media (max-width: 1024px) {
+  .strength-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    .strength-item {
+      display: flex;
       flex-direction: column;
-      align-items: flex-start;
-      gap: 48px 0;
-      padding: 80px 48px;
-      .info-side {
-        align-items: flex-start;
-        width: 100%;
-        .info-stats {
-          .info-stat {
-            align-items: flex-start;
-            &:first-child {
-              padding-left: 0;
-            }
-          }
+      padding: 28px;
+      background: #0f0f0f;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+    }
+    .strength-index {
+      font-size: 14px;
+      color: #777;
+      font-variant-numeric: tabular-nums;
+    }
+    .strength-title {
+      margin-top: 12px;
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #fff;
+      word-break: keep-all;
+    }
+    .strength-description {
+      margin-top: 8px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #aaa;
+      word-break: keep-all;
+    }
+  }
+}
+
+/* ----- contact ----- */
+.home-page .content-wrapper .contact-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px 0;
+  padding-top: 72px;
+  padding-bottom: 96px;
+  text-align: center;
+  .contact-title {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #fff;
+    word-break: keep-all;
+  }
+  .contact-btn {
+    display: flex;
+    align-items: center;
+    gap: 0 6px;
+    height: 52px;
+    padding: 0 28px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    background: #fff;
+    border-radius: 999px;
+    transition: opacity 0.2s ease;
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .home-page .content-wrapper {
+    .section .main-title-wrap .main-title {
+      font-size: 56px;
+    }
+    .project-section .project-wrap .project-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page .content-wrapper {
+    gap: 24px 0;
+    .section {
+      padding: 24px;
+      .main-title-wrap {
+        gap: 16px 0;
+        padding: 24px 0;
+        .main-title {
+          font-size: 40px;
         }
-        .info-career {
-          text-align: left;
-        }
-        .info-stack-list {
-          justify-content: flex-start;
-          max-width: 100%;
+        .main-description {
+          font-size: 16px;
+          word-break: keep-all;
         }
       }
     }
+    .project-section .title-wrap {
+      font-size: 16px;
+    }
+  }
+}
 
-    @media (max-width: 640px) {
-      gap: 32px 0;
-      padding: 56px 24px;
-      .info-main {
-        .info-description {
+@media (max-width: 640px) {
+  .home-page .content-wrapper .project-section .project-wrap .project-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .home-page .content-wrapper {
+    .intro-section .strength-list {
+      grid-template-columns: 1fr;
+      .strength-item {
+        min-height: 0;
+      }
+    }
+    .contact-section .contact-title {
+      font-size: 36px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page .content-wrapper {
+    .intro-section {
+      .title-wrap {
+        font-size: 16px;
+      }
+      .strength-list {
+        .strength-item {
+          padding: 20px;
+        }
+        .strength-title {
           font-size: 20px;
         }
-        .info-stats .info-stat .num {
-          font-size: 28px;
-        }
+      }
+    }
+    .contact-section {
+      gap: 24px 0;
+      padding-top: 48px;
+      padding-bottom: 64px;
+      .contact-title {
+        font-size: 24px;
       }
     }
   }

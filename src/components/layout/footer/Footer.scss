@@ -1,0 +1,31 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 32px;
+  color: #bbb;
+  font-size: 16px;
+  .contact {
+    display: flex;
+    align-items: center;
+    gap: 0 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    padding: 16px 24px;
+    font-size: 14px;
+    .contact {
+      gap: 0 20px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 16px;
+  }
+}

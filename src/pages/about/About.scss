@@ -1,0 +1,270 @@
+.about-page {
+  .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+  }
+
+  /* ----- header ----- */
+  .about-header {
+    display: flex;
+    flex-direction: column;
+    padding: 48px 0 96px;
+    .about-eyebrow {
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: #888;
+    }
+    .about-heading {
+      margin-top: 16px;
+      font-size: 80px;
+      line-height: 1.2;
+      font-weight: 500;
+      color: #fff;
+    }
+    .about-description {
+      margin-top: 20px;
+      font-size: 20px;
+      line-height: 1.5;
+      color: #ccc;
+      word-break: keep-all;
+    }
+  }
+
+  /* ----- stats ----- */
+  .stat-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px 0;
+      padding: 32px 24px;
+      & + .stat-item {
+        border-left: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      &:first-child {
+        padding-left: 0;
+      }
+      .stat-value {
+        font-size: 40px;
+        font-weight: 500;
+        line-height: 1.2;
+        color: #fff;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .stat-label {
+        font-size: 15px;
+        color: #888;
+        word-break: keep-all;
+      }
+    }
+  }
+
+  /* ----- section (좌: 타이틀 / 우: 내용) ----- */
+  .about-section {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0 48px;
+    padding: 72px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    .section-title {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: #ccc;
+    }
+    .section-content {
+      max-width: 760px;
+      .lead {
+        font-size: 32px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #fff;
+        word-break: keep-all;
+      }
+      .text {
+        margin-top: 20px;
+        font-size: 18px;
+        line-height: 1.7;
+        color: #aaa;
+        word-break: keep-all;
+      }
+    }
+  }
+
+  /* ----- 일하는 방식 ----- */
+  .principle-list {
+    display: flex;
+    flex-direction: column;
+    .principle-item {
+      display: flex;
+      gap: 0 32px;
+      padding: 32px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      &:first-child {
+        padding-top: 0;
+        border-top: 0;
+      }
+      &:last-child {
+        padding-bottom: 0;
+      }
+      .principle-index {
+        flex-shrink: 0;
+        width: 32px;
+        font-size: 14px;
+        line-height: 34px;
+        color: #777;
+        font-variant-numeric: tabular-nums;
+      }
+      .principle-title {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #fff;
+        word-break: keep-all;
+      }
+      .principle-description {
+        margin-top: 12px;
+        font-size: 16px;
+        line-height: 1.7;
+        color: #aaa;
+        word-break: keep-all;
+      }
+    }
+  }
+
+  /* ----- 기술 스택 ----- */
+  .skill-list {
+    display: flex;
+    flex-direction: column;
+    .skill-item {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      align-items: center;
+      gap: 12px 24px;
+      padding: 24px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      &:first-child {
+        padding-top: 0;
+        border-top: 0;
+      }
+      &:last-child {
+        padding-bottom: 0;
+      }
+    }
+    .skill-group {
+      font-size: 15px;
+      color: #888;
+    }
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .skill-tag {
+      height: 36px;
+      padding: 0 16px;
+      font-size: 15px;
+      line-height: 34px;
+      color: #ddd;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+    }
+  }
+
+  /* ----- closing ----- */
+  .about-closing {
+    padding: 120px 0 96px;
+    text-align: center;
+    .closing-text {
+      font-size: 40px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: #fff;
+      word-break: keep-all;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .about-page {
+    .about-header .about-heading {
+      font-size: 56px;
+    }
+    .stat-list .stat-item {
+      padding: 24px;
+      .stat-value {
+        font-size: 32px;
+      }
+    }
+    .about-section {
+      grid-template-columns: 1fr;
+      gap: 24px 0;
+      padding: 56px 0;
+    }
+    .about-closing .closing-text {
+      font-size: 32px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    .content-wrapper {
+      padding: 24px;
+    }
+    .about-header {
+      padding: 24px 0 56px;
+      .about-heading {
+        font-size: 40px;
+      }
+      .about-description {
+        font-size: 16px;
+      }
+    }
+    .stat-list {
+      grid-template-columns: 1fr;
+      .stat-item {
+        padding: 20px 0;
+        & + .stat-item {
+          border-left: 0;
+          border-top: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .stat-value {
+          font-size: 28px;
+        }
+      }
+    }
+    .about-section .section-content {
+      .lead {
+        font-size: 24px;
+      }
+      .text {
+        font-size: 16px;
+      }
+    }
+    .principle-list .principle-item {
+      gap: 0 16px;
+      .principle-title {
+        font-size: 20px;
+      }
+    }
+    .skill-list .skill-item {
+      grid-template-columns: 1fr;
+    }
+    .about-closing {
+      padding: 72px 0 56px;
+      .closing-text {
+        font-size: 22px;
+        br {
+          display: none;
+        }
+      }
+    }
+  }
+}
