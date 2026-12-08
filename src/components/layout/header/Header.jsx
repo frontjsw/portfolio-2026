@@ -16,9 +16,9 @@ export const Header = () => {
   return (
     <header className={`main-header ${isScroll ? "is-scroll" : ""}`}>
       <div className="header-inner">
-        <div className="title-wrap">
+        <NavLink to="/" className="title-wrap">
           <img className="logo" src="/assets/images/logo.svg" alt="SEUNGWON" />
-        </div>
+        </NavLink>
         <nav className="nav-wrap">
           <ul className="nav-list">
             <li className="nav-item">
