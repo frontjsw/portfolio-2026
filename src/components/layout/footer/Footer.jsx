@@ -1,5 +1,5 @@
 import "./Footer.scss";
-const Footer = () => {
+export const Footer = () => {
   return (
     <div className="footer">
       <div className="career">3+ Years Experience</div>
@@ -10,5 +10,3 @@ const Footer = () => {
     </div>
   );
 };
-
-export default Footer;

@@ -2,7 +2,7 @@ import { FadeUp, ProjectCard, RevealTitle } from "@/components";
 import "./Project.scss";
 import { projects } from "@/data/projects";
 
-const Project = () => {
+export const Project = () => {
   return (
     <div className="page-container project-page">
       <div className="content-wrapper">
@@ -38,5 +38,3 @@ const Project = () => {
     </div>
   );
 };
-
-export default Project;

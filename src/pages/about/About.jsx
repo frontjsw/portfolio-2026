@@ -35,7 +35,7 @@ const skills = [
   { group: "Design Tool", items: ["Figma"] },
 ];
 
-const About = () => {
+export const About = () => {
   return (
     <div className="page-container about-page">
       <div className="content-wrapper">
@@ -129,5 +129,3 @@ const About = () => {
     </div>
   );
 };
-
-export default About;

@@ -6,7 +6,7 @@ import "./Contact.scss";
 const EMAIL = "frontjsw@gmail.com";
 const GITHUB = "https://github.com/frontjsw";
 
-const Contact = () => {
+export const Contact = () => {
   const [isCopied, setIsCopied] = useState(false);
 
   const handleCopy = async () => {
@@ -88,5 +88,3 @@ const Contact = () => {
     </div>
   );
 };
-
-export default Contact;
