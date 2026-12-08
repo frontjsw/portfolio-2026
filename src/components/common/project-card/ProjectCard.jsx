@@ -24,7 +24,9 @@ export const ProjectCard = ({ data, variant = "overlay" }) => {
           <div className="project-footer">
             <div className="project-info">
               <div className="project-info-item">
-                <span className="project-info-item-label">참여 인원</span>
+                <span className="project-info-item-label">
+                  퍼블리싱 참여 인원
+                </span>
                 <span className="project-info-item-value">{data.teamSize}</span>
               </div>
               <div className="project-info-item">
